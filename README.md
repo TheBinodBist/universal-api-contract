@@ -85,23 +85,6 @@ Each issue has the shape `{ location, path, message }`, where `location` is `"st
 - `method` and `path` are labels for error messages and are not matched against the request
 - Extra fields are handled by your schema. With Zod, use `z.strictObject()` to reject them
 
-## Roadmap
-
-- [ ] v0.1: core validation and fetch adapter (in progress)
-- [ ] v0.2: Vitest and Jest matchers, strict mode
-- [ ] v0.3: CLI and CI reporters
-- [ ] v0.4: OpenAPI support and breaking-change detection
-- [ ] v1.0: docs, examples, npm release
-
-## Development
-
-| Command | Description |
-|---|---|
-| `npm test` | Run tests |
-| `npm run typecheck` | Check types |
-| `npm run lint` | Lint source and tests |
-| `npm run build` | Build ESM, CJS and type declarations |
-
 ## Author
 
 **Binod Bist** ([@thebinodbist](https://github.com/thebinodbist))
